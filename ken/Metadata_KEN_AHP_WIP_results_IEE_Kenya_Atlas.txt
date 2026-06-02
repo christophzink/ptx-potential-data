@@ -1,0 +1,24 @@
+Title: Kenya Wind Implementation Probability (WIP) Score (KEN_WIP_results_IEE_Kenya_Atlas)
+
+File Name: KEN_AHP_WIP_results_IEE_Kenya_Atlas.tif
+
+Description:
+Raster map showing potential areas and Implementation Probability for wind powerplants (wind: WIP) installations in Kenya, based on methodology described in Zink et.al (cf. source). Pixels can take any integer value from 0 (no potential) to 5 (highest implementation likelihood)
+
+Spatial Reference: EPSG:4326 (WGS 84)
+
+Data Type: Raster (GeoTIFF, Float32, 1 band)
+
+Extent: 33.90958786, -4.90032500 : 45.94519517, 5.06116581
+
+Value Range: 0 (no potential) to 5 (highest implementation likelihood)
+
+Author: Benedikt Häckner, Christoph Zink, Fraunhofer Institute for Energy Economics and Energy System Technology (IEE)
+
+Source: Fraunhofer IEE calculations according to: C. Zink, B. Hackner, M. Pfennig and M. Lindenmeyer, "Proposing a Methodology to Evaluate the Feasibility and Implementation Potential of Wind Energy in Africa Using GIS Data," 2024 IEEE PES/IAS PowerAfrica, Johannesburg, South Africa, 2024, pp. 1-7, doi:10.1109/PowerAfrica61624.2024.10759357.
+
+Usage Notes: For use in GIS software supporting GeoTIFF format. Suitable for site selection and spatial analysis of PV potential in Kenya.
+
+License: The material in this work is subject to copyright. Because the Fraunhofer IEE encourages dissemination of its knowledge, this work may be reproduced, in whole or in part, for noncommercial purposes, as long as full attribution to this work is given. For any commercial use or further questions, please contact Benedikt Häckner or Christoph Zink.
+
+Contact: benedikt.haeckner@iee.fraunhofer.de or christoph.zink@iee.fraunhofer.de

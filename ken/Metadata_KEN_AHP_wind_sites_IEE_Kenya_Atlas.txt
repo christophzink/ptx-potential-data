@@ -1,0 +1,24 @@
+Title: Kenya AHP Wind Sites (KEN_AHP_wind_sites_IEE_Kenya_Atlas)
+
+File Name: KEN_AHP_wind_sites_IEE_Kenya_Atlas.tif
+
+Description:
+Raster map showing prioritized locations for wind powerplant (wind) installations in Kenya, based on Analytic Hierarchy Process (AHP) multi-criteria analysis. Pixel values can range from 0 (no potential) to 5 (best locations).
+
+Spatial Reference: EPSG:4326 (WGS 84)
+
+Data Type: Raster (GeoTIFF, Float32, 1 band)
+
+Extent: 33.90958786, -4.90032500 : 45.94519517, 5.06116581
+
+Value Range: 0 (no potential) to 4.36 (best locations)
+
+Author: Benedikt Häckner, Christoph Zink, Fraunhofer Institute for Energy Economics and Energy System Technology (IEE)
+
+Source: Fraunhofer IEE Calcuations using the Analytic Hierarchy Process (AHP) with multiple spatial criteria (cf. Methodology_GIS_Analysis_PtX_KenyaAtlas.pdf for citation rules)
+
+Usage Notes: For use in GIS software supporting GeoTIFF format. Suitable for site selection and spatial analysis of PV potential in Kenya.
+
+License: The material in this work is subject to copyright. Because the Fraunhofer IEE encourages dissemination of its knowledge, this work may be reproduced, in whole or in part, for noncommercial purposes, as long as full attribution to this work is given. For any commercial use or further questions, please contact Benedikt Häckner or Christoph Zink.
+
+Contact: benedikt.haeckner@iee.fraunhofer.de or christoph.zink@iee.fraunhofer.de
