@@ -1,6 +1,6 @@
 # Africa PtX Atlas Data
 
-This repository contains the data used by the [Africa PtX Atlas](https://apps.energymaps.de/africa-ptx-atlas) application.
+This repository contains the data used by the [Africa PtX Atlas](https://apps.energymaps.de/africa-ptx-atlas) web-atlas.
 
 The purpose of this repository is to provide downloadable, versioned data that powers the atlas.
 
@@ -16,9 +16,8 @@ Examples:
 Example layout:
 
 ```text
-data/
-  ken/
-  nga/
-  mar/
+ken/
+nga/
+mar/
 ```
 
